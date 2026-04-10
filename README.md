@@ -12,7 +12,7 @@
 
 ### Fullstack Developer · Web Systems · Colombia 🇨🇴
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=I+build+systems+that+help+businesses+scale;Fullstack+Web+Developer;Open+to+freelance+projects+%26+junior+roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=I+build+web+systems+that+automate+operations+and+save+time;Fullstack+Web+Developer;Open+to+freelance+projects+%26+junior+roles)](https://git.io/typing-svg)
 
 </div>
 
@@ -28,7 +28,7 @@
 - 🚀 I enjoy building systems from scratch and taking them to production — each version teaching me something new.
 - 🧠 I work independently, communicate clearly, and write maintainable code.
 - 💼 Looking for my **first internship or junior role** in web development.
-- 💰 Also open to small freelance projects as I build real-world experience.
+- 💰 Also open to freelance projects and real-world business solutions.
 
 **🇪🇸 ES:**
 - 💻 Construyo sistemas que ayudan a empresas a ahorrar tiempo, reducir errores y escalar operaciones.
@@ -36,7 +36,7 @@
 - 🚀 Disfruto construir sistemas desde cero y llevarlos a producción — cada versión me enseña algo nuevo.
 - 🧠 Trabajo bien de forma independiente, me comunico con claridad y escribo código mantenible.
 - 💼 Buscando mis **primeras prácticas o rol junior** en desarrollo web.
-- 💰 Abierto también a proyectos freelance pequeños mientras gano experiencia real.
+- 💰 Abierto a proyectos freelance y soluciones reales para negocios.
 
 <br clear="right"/>
 
@@ -129,7 +129,10 @@
 <div align="center">
 
 **🇬🇧** Need a system to automate your business or improve operations?
+I can help you build a custom solution based on your needs.
+
 **🇪🇸** ¿Necesitas un sistema para automatizar tu negocio u optimizar operaciones?
+Puedo ayudarte a construir una solución a medida según lo que necesitas.
 
 📩 **nicolasparrasilva314@gmail.com**
 
