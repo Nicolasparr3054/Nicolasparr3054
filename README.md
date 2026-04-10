@@ -53,7 +53,7 @@
 | ⚙️ Custom web applications | ⚙️ Aplicaciones web a medida |
 | 🔄 Process automation | 🔄 Automatización de procesos manuales |
 
-💰 Budget-friendly rates · Let's talk → nicolasparrasilva314@gmail.com
+💰 Pricing based on project needs and complexity · 📩 nicolasparrasilva314@gmail.com
 
 </div>
 
