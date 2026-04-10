@@ -12,7 +12,7 @@
 
 ### Fullstack Developer · Web Systems · Colombia 🇨🇴
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Fullstack+Web+Developer;I+build+systems+that+solve+real+problems;Open+to+freelance+projects+%26+junior+roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=I+build+systems+that+help+businesses+scale;Fullstack+Web+Developer;Open+to+freelance+projects+%26+junior+roles)](https://git.io/typing-svg)
 
 </div>
 
@@ -23,22 +23,39 @@
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right" width="280"/>
 
 **🇬🇧 EN:**
-- 💡 I build complete web management systems — from database to UI — that help businesses replace spreadsheets with real software.
+- 💻 I build systems that help businesses save time, reduce errors, and scale operations.
 - 🎓 SENA apprentice in **Software Analysis and Development Technology**, building production systems alongside my studies.
-- 🚀 My main project, Inventario Pro, reached v6 with multi-branch support, PDF billing, barcode generation, and PWA mode.
 - 🚀 I enjoy building systems from scratch and taking them to production — each version teaching me something new.
-- 💼 Open to **freelance projects** (priced in USD) and **junior / trainee roles**.
-- 🤝 Looking for real projects, technical mentorship, and professional growth.
+- 🧠 I work independently, communicate clearly, and write maintainable code.
+- 💼 Looking for my **first internship or junior role** in web development.
+- 💰 Also open to small freelance projects as I build real-world experience.
 
 **🇪🇸 ES:**
-- 💡 Desarrollo sistemas de gestión web completos — desde la base de datos hasta la UI — que ayudan a empresas a reemplazar Excel con software real.
+- 💻 Construyo sistemas que ayudan a empresas a ahorrar tiempo, reducir errores y escalar operaciones.
 - 🎓 Aprendiz SENA en **Tecnología en Análisis y Desarrollo de Software**, construyendo sistemas en producción mientras estudio.
 - 🚀 Disfruto construir sistemas desde cero y llevarlos a producción — cada versión me enseña algo nuevo.
 - 🧠 Trabajo bien de forma independiente, me comunico con claridad y escribo código mantenible.
-- 💼 Abierto a **proyectos freelance** (cotizados en USD) y **roles junior / aprendiz**.
-- 🤝 Busco proyectos reales, mentoría técnica y crecimiento profesional.
+- 💼 Buscando mis **primeras prácticas o rol junior** en desarrollo web.
+- 💰 Abierto también a proyectos freelance pequeños mientras gano experiencia real.
 
 <br clear="right"/>
+
+---
+
+## 💼 Services / Servicios
+
+<div align="center">
+
+| 🇬🇧 What I build | 🇪🇸 Qué construyo |
+|---|---|
+| 📦 Inventory & management systems | 📦 Sistemas de inventario y gestión |
+| 🧾 Billing & automation tools | 🧾 Herramientas de facturación y automatización |
+| ⚙️ Custom web applications | ⚙️ Aplicaciones web a medida |
+| 🔄 Process automation | 🔄 Automatización de procesos manuales |
+
+💰 Budget-friendly rates · Let's talk → nicolasparrasilva314@gmail.com
+
+</div>
 
 ---
 
@@ -102,6 +119,23 @@
 
 [![AgroMach-V9](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Nicolasparr3054&repo=AgroMach-V9.&theme=algolia)](https://github.com/Nicolasparr3054/AgroMach-V9.)
 [![inventario-pro](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Nicolasparr3054&repo=inventario-pro&theme=algolia)](https://github.com/Nicolasparr3054/inventario-pro)
+
+</div>
+
+---
+
+## 🤝 Let's Work Together / Trabajemos Juntos
+
+<div align="center">
+
+**🇬🇧** Need a system to automate your business or improve operations?
+**🇪🇸** ¿Necesitas un sistema para automatizar tu negocio u optimizar operaciones?
+
+📩 **nicolasparrasilva314@gmail.com**
+
+💼 Open to freelance projects · Junior roles · Internships
+
+*Let's build something real.*
 
 </div>
 
